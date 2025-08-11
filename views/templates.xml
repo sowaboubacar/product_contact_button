@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Remplacer le prix dans la grille produits -->
+    <template id="replace_price_button" inherit_id="website_sale.products_item">
+        <xpath expr="//span[@data-oe-type='monetary']" position="replace">
+            <a href="/contactus" class="btn btn-primary">Contactez-nous</a>
+        </xpath>
+    </template>
+</odoo>
